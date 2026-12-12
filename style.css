@@ -911,3 +911,33 @@ margin: clamp(40px, 5vw, 72px) 0 0;
     background-position: center;
   }
 }
+
+.tagline-mobile {
+  display: none;
+}
+
+@media (max-width: 600px) {
+
+  .tagline-desktop {
+    display: none;
+  }
+
+  .tagline-mobile {
+    display: block;
+  }
+
+  .hero__date {
+    display: none;
+  }
+
+  .hero__tagline {
+    background: transparent;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-align: left;
+    padding: 0;
+    bottom: 20px;
+  }
+
+} 
