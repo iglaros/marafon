@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Pangolin&display=swap');
 
 :root {
   --red: #93212f;
@@ -11,7 +11,7 @@
   --gutter: max(8.333333%, calc((100% - 1200px) / 2));
 
 
---heading-size: clamp(24px, 2.22vw, 32px);
+--heading-size: clamp(26px, 2.36vw, 34px);
 --text-size: clamp(17px, 1.6vw, 23px);
 --caption-size: clamp(12px, 1.11vw, 16px);
 
@@ -51,8 +51,9 @@ figure {
 }
 
 h2 {
+  font-family: "Pangolin", cursive;
   font-size: var(--heading-size);
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.2;
 }
 
@@ -657,7 +658,7 @@ margin: clamp(40px, 5vw, 72px) 0 0;
     --gutter: 16px;
 
     --text-size: 17px;
-    --heading-size: 24px;
+    --heading-size: 26px;
     --caption-size: 13px;
 
     --section-gap: 80px;
@@ -681,6 +682,7 @@ margin: clamp(40px, 5vw, 72px) 0 0;
   .intro__aside {
     font-size: 24px;
     line-height: 1.25;
+    font-family: "Jost", Arial, sans-serif;
   }
 
   /* Блок с Ульяной */
