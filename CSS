@@ -1,0 +1,1018 @@
+:root {
+  --red: #93212f;
+  --deep-red: #862d38;
+  --cream: #f8eedf;
+  --page: min(1200px, calc(100vw - 48px));
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #000;
+  background: #fff;
+  font-family: "Inter:Regular", Inter, Arial, sans-serif;
+  font-size: 27px;
+  line-height: 1.22;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+p,
+figure {
+  margin: 0;
+}
+
+h2 {
+  font-family: "Inter:Bold", Inter, Arial, sans-serif;
+  font-size: 37px;
+  line-height: normal;
+}
+
+.content {
+  width: min(792px, calc(100vw - 48px));
+  margin-left: max(24px, calc((100vw - 1200px) / 2));
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: 312px 1fr;
+  gap: 96px;
+  width: var(--page);
+  margin-inline: auto;
+}
+
+/* --- ГЛАВНЫЙ БЛОК С КАРТИНКОЙ --- */
+/* --- ГЛАВНЫЙ БЛОК С КАРТИНКОЙ --- */
+.hero {
+  position: relative;
+  /* Убираем height: 650px; Теперь высота будет зависеть от картинки */
+  padding-top: 40%; /* Это создает высоту на основе ширины экрана, чтобы сохранить пропорции */
+  color: #fff;
+  background-image:
+    linear-gradient(90deg, rgba(56, 5, 14, 0.4), rgba(56, 5, 14, 0.0)), /* Чуть затемнили левый край для читаемости */
+    url("https://i.ibb.co/pv8CX0rJ/hero-image.jpg");
+
+  /* Картинка заполняет блок, но не искажается */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat; /* Запрещаем дублирование */
+  
+  overflow: hidden;
+}
+
+.hero__inner {
+  position: relative;
+  width: var(--page);
+  height: 100%;
+  margin-inline: auto;
+}
+
+
+
+/* Слово LoveStory рукописным шрифтом */
+.hero h1 strong {
+  display: block;
+  margin-top: 10px;
+  font-family: "Island Moments:Regular", cursive; 
+  font-size: 90px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.hero__city {
+  position: absolute;
+  top: 35%; /* Привязываем к высоте в процентах, чтобы не съезжало */
+  left: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-family: "Intel One Mono:Regular", monospace;
+  font-size: 20px; /* Сделали меньше */
+  line-height: 1;
+}
+
+/* Текст заголовка */
+.hero h1 {
+  position: absolute;
+  top: 42%; 
+  left: 0;
+  width: 500px; 
+  color: #f6d8d8;
+  font-family: "Inter:Regular", Inter, Arial, sans-serif; 
+  font-size: 32px; /* Уменьшили с 42, чтобы влезало */
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* Слово LoveStory рукописным шрифтом */
+.hero h1 strong {
+  display: block;
+  margin-top: 5px;
+  font-family: "Island Moments:Regular", cursive; 
+  font-size: 80px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* Круг с датой */
+.hero__date {
+  position: absolute;
+  top: 10%; /* Сдвинули вверх, чтобы не закрывал лица */
+  right: 0;
+  display: flex;
+  width: 160px; 
+  height: 160px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border-radius: 50%;
+  color: var(--red);
+  background: var(--cream);
+  font-family: "Inter:Regular", Inter, sans-serif;
+  font-size: 18px;
+  text-align: center;
+  line-height: 1.2;
+}
+
+/* Нижняя полоска */
+.hero__tagline {
+  position: absolute;
+  right: 0;
+  bottom: 20px; 
+  left: 0;
+  min-height: auto;
+  padding: 15px 20px;
+  border-radius: 0; 
+  background: rgba(0, 0, 0, 0.3); 
+  font-size: 18px;
+  text-align: center;
+}
+
+.intro {
+  padding-top: 158px;
+}
+
+.intro {
+  padding-top: 158px;
+}
+
+.intro__aside {
+  color: var(--red);
+  font-family: "Inter:Medium", Inter, sans-serif;
+  font-weight: 500;
+}
+
+.intro__copy {
+  display: flex;
+  max-width: 792px;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.conversation {
+  margin-top: 198px;
+}
+
+.conversation h2 {
+  width: 996px;
+  max-width: calc(100vw - 48px);
+  margin-bottom: 8px;
+}
+
+/* --- Секции с картинками телефонов --- */
+.phones {
+  width: 100%;
+  max-width: 1370px; /* Ограничиваем максимальную ширину, как было задумано */
+  margin: 40px auto 0; /* Отступ сверху и центрирование */
+  display: flex;
+  justify-content: center;
+}
+
+.phones--second {
+  margin-top: 54px;
+}
+
+/* Сама картинка */
+.phones__single-image {
+  width: 100%; /* Картинка занимает всю доступную ширину */
+  height: auto; /* Высота подстраивается автоматически, чтобы не искажать фото */
+  display: block;
+}
+
+/* На мобильных устройствах картинка тоже будет тянуться на всю ширину */
+@media (max-width: 900px) {
+  .phones {
+    padding: 0; /* Убираем отступы по бокам, если нужно */
+    margin-top: 30px;
+  }
+}
+
+.phone--raised {
+  transform: translateY(-32px);
+}
+
+.phone--high {
+  transform: translateY(-64px);
+}
+
+.phone__screen {
+  position: absolute;
+  z-index: 0;
+  top: 2.05%;
+  left: 5.25%;
+  width: 89.5%;
+  height: 95.75%;
+  border-radius: 6.5% / 3%;
+  object-fit: cover;
+}
+
+.phone__frame {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.follow-up {
+  margin-top: 70px;
+}
+
+.meeting {
+  margin-top: 60px;
+  grid-template-columns: 792px 1fr;
+  gap: 22px;
+}
+
+.meeting__copy p {
+  margin-top: 13px;
+}
+
+.host {
+  align-self: start;
+  text-align: right;
+}
+
+.host img {
+  width: 330px;
+  margin-left: auto;
+  border-radius: 50%;
+}
+
+.host figcaption {
+  margin-top: 14px;
+  font-size: 20px;
+}
+
+.sympathy {
+  margin-top: 235px;
+}
+
+.sympathy p {
+  margin-top: 7px;
+}
+
+.phones--second {
+  margin-top: 54px;
+}
+
+.stories {
+  margin-top: 130px;
+}
+
+.stories__intro p {
+  margin-top: 23px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  width: min(1185px, calc(100vw - 48px));
+  margin: 4px auto 0;
+  gap: 28px 22px;
+  align-items: start;
+}
+
+.gallery figure {
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  line-height: normal;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery figcaption {
+  max-width: 593px;
+  margin-top: 12px;
+}
+
+.gallery__wide {
+  grid-column: 1 / -1;
+}
+
+.gallery__wide img {
+  aspect-ratio: 1185 / 790;
+}
+
+.gallery__tall--left {
+  grid-column: 1 / 7;
+}
+
+.gallery__tall--left img {
+  aspect-ratio: 588 / 883;
+}
+
+.gallery__portrait--right {
+  grid-column: 7 / 12;
+}
+
+.gallery__portrait--right img {
+  aspect-ratio: 429 / 642;
+}
+
+.gallery__small {
+  grid-column: 1 / 7;
+  display: grid !important;
+  grid-template-columns: 235px 1fr;
+  align-items: end;
+}
+
+.gallery__small img {
+  grid-column: 2;
+  aspect-ratio: 2 / 3;
+}
+
+.gallery__small figcaption {
+  grid-column: 1;
+  grid-row: 1;
+  padding-right: 14px;
+}
+
+.gallery__tall--right {
+  grid-column: 7 / -1;
+  margin-top: -90px;
+}
+
+.gallery__tall--right img {
+  aspect-ratio: 588 / 782;
+}
+
+.gallery__narrow {
+  grid-column: 1 / 5;
+}
+
+.gallery__narrow img {
+  aspect-ratio: 379 / 568;
+}
+
+.gallery__friends {
+  grid-column: 5 / -1;
+  margin-top: 73px;
+  text-align: right;
+}
+
+.gallery__friends img {
+  aspect-ratio: 781 / 586;
+}
+
+.gallery__friends figcaption {
+  margin-left: auto;
+}
+
+.faq {
+  display: flex;
+  width: min(1120px, calc(100vw - 48px));
+  margin: 173px auto 0;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.faq details {
+  overflow: hidden;
+  background: #fff;
+}
+
+.faq summary {
+  display: flex;
+  min-height: 93px;
+  padding: 30px 40px;
+  cursor: pointer;
+  list-style: none;
+  align-items: center;
+  gap: 16px;
+  font-family: "Inter:Bold", Inter, sans-serif;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+  flex: 0 0 auto;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14' stroke='%23222' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E") center / 24px 24px no-repeat;
+  content: "";
+  transition: transform 0.3s cubic-bezier(0, 0, 0.58, 1);
+}
+
+.faq details[open] summary::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h14' stroke='%23222' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E");
+}
+
+.faq details p {
+  max-width: 955px;
+  padding: 0 40px 30px;
+  font-size: 27px;
+  animation: faq-open 0.3s cubic-bezier(0, 0, 0.58, 1);
+}
+
+@keyframes faq-open {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.signup {
+  width: var(--page);
+  margin: 71px auto 0;
+  padding-bottom: 132px;
+}
+
+.signup h2 {
+  color: var(--red);
+  font-size: 53px;
+}
+
+.signup__meta {
+  margin-top: 0;
+}
+
+.signup__body {
+  display: grid;
+  grid-template-columns: 487px 1fr;
+  gap: 113px;
+  margin-top: 42px;
+  align-items: start;
+}
+
+.signup a {
+  display: flex;
+  min-height: 91px;
+  padding: 16px 40px;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: var(--deep-red);
+  font-family: "Inter:Bold", Inter, sans-serif;
+  font-size: 37px;
+  font-weight: 700;
+  line-height: 49px;
+  text-decoration: none;
+}
+
+.signup ul {
+  margin: -35px 0 0;
+  padding-left: 41px;
+  line-height: 49px;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --page: calc(100vw - 32px);
+  }
+
+  body {
+    font-size: 18px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .content {
+    width: var(--page);
+    margin-inline: auto;
+  }
+
+  .page-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .hero {
+    height: 650px;
+    background-position: 56% center;
+  }
+
+  .hero::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+  }
+
+  .hero__inner {
+    z-index: 1;
+  }
+
+  .hero__city {
+    top: 116px;
+    font-size: 20px;
+  }
+
+  .hero h1 {
+    top: 176px;
+    width: min(350px, 80vw);
+    font-size: 42px;
+    line-height: 56px;
+  }
+
+  .hero h1 strong {
+    font-size: 84px;
+  }
+
+  .hero__date {
+    top: 20px;
+    width: 128px;
+    height: 128px;
+    font-size: 23px;
+  }
+
+  .hero__tagline {
+    bottom: 16px;
+    padding: 18px;
+    font-size: 19px;
+  }
+
+  .intro {
+    padding-top: 70px;
+  }
+
+  .intro__aside {
+    font-size: 29px;
+  }
+
+  .intro__copy {
+    gap: 18px;
+  }
+
+  .conversation {
+    margin-top: 95px;
+  }
+
+  .conversation h2 {
+    width: auto;
+  }
+
+  .phones {
+    width: 100%;
+    height: auto;
+    margin-top: 40px;
+    padding: 0 8px;
+    gap: 2px;
+  }
+
+  .phone {
+    width: 34%;
+  }
+
+  .phone--raised {
+    transform: translateY(-8px);
+  }
+
+  .phone--high {
+    transform: translateY(-16px);
+  }
+
+  .follow-up {
+    margin-top: 55px;
+  }
+
+  .meeting {
+    margin-top: 70px;
+  }
+
+  .host {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 16px;
+    align-items: end;
+    text-align: left;
+  }
+
+  .host img {
+    width: 140px;
+    margin: 0;
+  }
+
+  .host figcaption {
+    font-size: 15px;
+  }
+
+  .sympathy {
+    margin-top: 100px;
+  }
+
+  .stories {
+    margin-top: 110px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    width: var(--page);
+    gap: 28px 12px;
+    margin-top: 42px;
+  }
+
+  .gallery figure {
+    grid-column: auto;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .gallery__wide {
+    grid-column: 1 / -1 !important;
+  }
+
+  .gallery__small {
+    display: flex !important;
+  }
+
+  .gallery__friends {
+    grid-column: 1 / -1 !important;
+  }
+
+  .faq {
+    width: 100%;
+    margin-top: 100px;
+  }
+
+  .faq summary {
+    min-height: 74px;
+    padding: 22px 16px;
+    font-size: 18px;
+  }
+
+  .faq details p {
+    padding: 0 16px 22px;
+    font-size: 18px;
+  }
+
+  .signup {
+    margin-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .signup h2 {
+    font-size: 35px;
+  }
+
+  .signup__meta {
+    margin-top: 12px;
+  }
+
+  .signup__body {
+    display: flex;
+    margin-top: 35px;
+    flex-direction: column-reverse;
+    gap: 28px;
+  }
+
+  .signup ul {
+    margin: 0;
+    padding-left: 25px;
+    line-height: 1.8;
+  }
+
+  .signup a {
+    width: 100%;
+    min-height: 70px;
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 570px;
+  }
+
+  .hero h1 {
+    top: 165px;
+    font-size: 36px;
+    line-height: 49px;
+  }
+
+  .hero h1 strong {
+    font-size: 72px;
+  }
+
+  .hero__date {
+    width: 112px;
+    height: 112px;
+    font-size: 20px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery__wide,
+  .gallery__friends {
+    grid-column: 1 / -1;
+  }
+}
+
+
+/* ===== ИСПРАВЛЕНИЕ ПЕРВОГО ЭКРАНА — ВЕРСИЯ 2 ===== */
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+}
+
+h2 {
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 700;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1440 / 800;
+  padding: 0;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Фото отдельным слоем — так проще управлять яркостью и позицией */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("https://i.ibb.co/pv8CX0rJ/hero-image.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 61% center;
+  filter: brightness(1.08) saturate(1.05);
+  z-index: -2;
+}
+
+/* Легкое затемнение только слева, чтобы текст читался */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(56, 5, 14, 0.22) 0%,
+    rgba(56, 5, 14, 0.08) 28%,
+    rgba(56, 5, 14, 0) 55%
+  );
+  z-index: -1;
+}
+
+.hero__inner {
+  position: absolute;
+  inset: 0;
+  width: 83.3333%;
+  max-width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+.hero__city {
+  position: absolute;
+  top: 28%;
+  left: 0;
+  color: rgba(255, 255, 255, 0.68);
+  font-family: "Intel One Mono", monospace;
+  font-size: clamp(16px, 2.2vw, 32px);
+  line-height: 1;
+}
+
+.hero h1 {
+  position: absolute;
+  top: 34%;
+  left: 0;
+  width: 34%;
+  color: #f6d8d8;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: clamp(22px, 3vw, 44px);
+  font-weight: 400;
+  line-height: 1.22;
+}
+
+.hero h1 strong {
+  display: block;
+  margin-top: 6px;
+  font-family: "Island Moments", cursive;
+  font-size: clamp(42px, 7vw, 104px);
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.hero__date {
+  position: absolute;
+  top: 7%;
+  right: 0;
+  display: flex;
+  width: clamp(110px, 14.1vw, 203px);
+  height: clamp(110px, 14.1vw, 203px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 50%;
+  color: var(--red);
+  background: var(--cream);
+  font-family: "Inter", Arial, sans-serif;
+  font-size: clamp(14px, 1.7vw, 24px);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.hero__tagline {
+  position: absolute;
+  right: 0;
+  bottom: 1.5%;
+  left: 0;
+  padding: 14px 20px;
+  border-radius: 10px;
+  background: rgba(134, 25, 37, 0.42);
+  font-size: clamp(13px, 1.875vw, 27px);
+  text-align: center;
+  color: #fff;
+}
+
+/* Мобильная версия */
+@media (max-width: 600px) {
+  .hero {
+    aspect-ratio: auto;
+    height: 560px;
+  }
+
+  .hero::before {
+    background-position: 63% center;
+  }
+
+  .hero__inner {
+    width: calc(100% - 32px);
+  }
+
+  .hero__city {
+    top: 31%;
+    font-size: 17px;
+  }
+
+  .hero h1 {
+    top: 37%;
+    width: 74%;
+    font-size: 30px;
+  }
+
+  .hero h1 strong {
+    font-size: 64px;
+  }
+
+  .hero__date {
+    top: 4%;
+    width: 105px;
+    height: 105px;
+    font-size: 15px;
+  }
+
+  .hero__tagline {
+    bottom: 12px;
+    font-size: 16px;
+  }
+}
+/* Новый фон первого экрана */
+
+.hero {
+  background: url("https://i.ibb.co/Yn2729r/hero-image.jpg") 
+    center center / cover no-repeat;
+  aspect-ratio: 1440 / 800;
+  padding: 0;
+}
+
+/* Убираем дополнительные слои и затемнение */
+
+.hero::before,
+.hero::after {
+  display: none;
+}
+
+.hero__photo {
+  display: none;
+}
+.hero__date {
+  right: 12%;
+  top: 12%;
+}
+
+/* Вводный блок — две колонки */
+
+.intro {
+  display: grid;
+  grid-template-columns: 26% 1fr;
+  gap: 8%;
+  width: 83.3333%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: clamp(60px, 11vw, 158px);
+  align-items: start;
+}
+
+.intro__aside {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: clamp(17px, 2.57vw, 37px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.intro__copy {
+  font-size: clamp(14px, 1.875vw, 27px);
+  line-height: 1.3;
+  gap: 1em;
+}
+
+/* На смартфонах — одна колонка */
+
+@media (max-width: 480px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    width: calc(100% - 32px);
+  }
+}
+
+/* Блок с фотографией Ульяны */
+
+.meeting {
+  display: grid;
+  grid-template-columns: 66% 1fr;
+  gap: 4%;
+  width: 83.3333%;
+  max-width: 1200px;
+  margin-inline: auto;
+  align-items: start;
+}
+
+.host {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.host img {
+  width: 100%;
+  max-width: 330px;
+  height: auto;
+  border-radius: 50%;
+}
+
+.host figcaption {
+  font-size: clamp(11px, 1.39vw, 20px);
+  margin-top: 12px;
+}
+
+/* На смартфонах */
+
+@media (max-width: 480px) {
+  .meeting {
+    grid-template-columns: 1fr;
+    width: calc(100% - 32px);
+    gap: 24px;
+  }
+
+  .host img {
+    max-width: 200px;
+  }
+}
