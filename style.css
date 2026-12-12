@@ -10,9 +10,9 @@
   --page: min(1200px, 83.333333%);
   --gutter: max(8.333333%, calc((100% - 1200px) / 2));
 
-  --text-size: clamp(16px, 1.875vw, 27px);
-  --heading-size: clamp(24px, 2.57vw, 37px);
-  --caption-size: clamp(12px, 1.39vw, 20px);
+--text-size: clamp(17px, 1.6vw, 23px);
+--heading-size: clamp(24px, 2.22vw, 32px);
+--caption-size: clamp(12px, 1.11vw, 16px);
 
   --section-gap: clamp(80px, 13.9vw, 200px);
   --image-gap: clamp(24px, 2.78vw, 40px);
@@ -31,7 +31,7 @@ body {
   margin: 0;
   color: #000;
   background: #fff;
-  font-family: "Inter", Arial, sans-serif;
+  font-family: "Carlito", Arial, sans-serif;
   font-size: var(--text-size);
   line-height: 1.3;
 }
