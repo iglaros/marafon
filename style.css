@@ -1282,3 +1282,22 @@ h2 {
   margin-top: 16px;
   padding-top: 0;
 }
+/* Бордовый фон финального блока */
+
+.signup {
+  background: #93212f;
+  color: #ffffff;
+  width: 100%;
+  max-width: none;
+  padding: 80px max(16px, calc((100% - 1200px) / 2));
+}
+
+.signup h2,
+.signup__meta,
+.signup ul {
+  color: #ffffff;
+}
+
+.signup a {
+  color: #542016;
+}
