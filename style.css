@@ -885,3 +885,11 @@ margin: clamp(40px, 5vw, 72px) 0 0;
   text-align: right;
   margin-left: auto;
 } 
+
+.gallery .caption-top-right {
+  order: -1;
+  text-align: right;
+  margin-top: 0;
+  margin-bottom: 12px;
+  margin-left: auto;
+}
