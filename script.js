@@ -8,10 +8,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const node = walker.currentNode;
 
     node.nodeValue = node.nodeValue.replace(
-      /(^|[\s«„(])([а-яё]{1,2}|для|без|под|над|при|про|через|или|что|как|если)[ \t]+(?=\S)/gi,
-      "$1$2\u00A0"
+      /(?<![а-яё])([а-яё]{1,2}|для|без|под|над|при|про|через|или|что|как|если|между|перед|после|около)[ \t\r\n]+(?=\S)/gi,
+      "$1\u00A0"
     );
   }
 });
-
-
