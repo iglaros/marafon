@@ -903,3 +903,11 @@ margin: clamp(40px, 5vw, 72px) 0 0;
   margin: 0;
   padding-right: 14px;
 }
+
+@media (max-width: 600px) {
+  .hero {
+    background-image: url("assets/hero-mobile.png");
+    background-size: cover;
+    background-position: center;
+  }
+}
