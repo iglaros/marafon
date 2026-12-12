@@ -1,4 +1,4 @@
-7:root {
+77:root {
   --red: #93212f;
   --deep-red: #862d38;
   --cream: #f8eedf;
@@ -1278,3 +1278,7 @@ h2 {
   line-height: 1.15;
   font-weight: 500;
 } 
+.phones--second {
+  margin-top: 16px;
+  padding-top: 0;
+}
