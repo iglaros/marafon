@@ -1,4 +1,4 @@
-:root {
+7:root {
   --red: #93212f;
   --deep-red: #862d38;
   --cream: #f8eedf;
@@ -1272,3 +1272,9 @@ h2 {
 .signup a:active {
   background-color: #ED7D19;
 }
+
+.intro__aside {
+  font-size: clamp(17px, 2.08vw, 30px);
+  line-height: 1.15;
+  font-weight: 500;
+} 
