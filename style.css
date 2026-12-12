@@ -223,7 +223,7 @@ h2 {
 }
 
 .stories {
-  margin-top: clamp(40px, 6vw, 85px);
+  margin-top: var(--section-gap);
 }
 
 .conversation p,
