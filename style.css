@@ -17,7 +17,7 @@ body {
   margin: 0;
   color: #000;
   background: #fff;
-  font-family: "Inter:Regular", Inter, Arial, sans-serif;
+  font-family: "Inter", Inter, Arial, sans-serif;
   font-size: 27px;
   line-height: 1.22;
 }
@@ -35,7 +35,7 @@ figure {
 }
 
 h2 {
-  font-family: "Inter:Bold", Inter, Arial, sans-serif;
+  font-family: "Inter", Inter, Arial, sans-serif;
   font-size: 37px;
   line-height: normal;
 }
@@ -85,7 +85,7 @@ h2 {
 .hero h1 strong {
   display: block;
   margin-top: 10px;
-  font-family: "Island Moments:Regular", cursive; 
+  font-family: "Island Moments", cursive; 
   font-size: 90px;
   font-weight: 400;
   line-height: 1;
@@ -96,7 +96,7 @@ h2 {
   top: 35%; /* Привязываем к высоте в процентах, чтобы не съезжало */
   left: 0;
   color: rgba(255, 255, 255, 0.8);
-  font-family: "Intel One Mono:Regular", monospace;
+  font-family: "Intel One Mono", monospace;
   font-size: 20px; /* Сделали меньше */
   line-height: 1;
 }
@@ -108,7 +108,7 @@ h2 {
   left: 0;
   width: 500px; 
   color: #f6d8d8;
-  font-family: "Inter:Regular", Inter, Arial, sans-serif; 
+  font-family: "Inter", Inter, Arial, sans-serif; 
   font-size: 32px; /* Уменьшили с 42, чтобы влезало */
   font-weight: 400;
   line-height: 1.2;
@@ -118,7 +118,7 @@ h2 {
 .hero h1 strong {
   display: block;
   margin-top: 5px;
-  font-family: "Island Moments:Regular", cursive; 
+  font-family: "Island Moments", cursive; 
   font-size: 80px;
   font-weight: 400;
   line-height: 1;
@@ -139,7 +139,7 @@ h2 {
   border-radius: 50%;
   color: var(--red);
   background: var(--cream);
-  font-family: "Inter:Regular", Inter, sans-serif;
+  font-family: "Inter", Inter, sans-serif;
   font-size: 18px;
   text-align: center;
   line-height: 1.2;
@@ -169,7 +169,7 @@ h2 {
 
 .intro__aside {
   color: var(--red);
-  font-family: "Inter:Medium", Inter, sans-serif;
+  font-family: "Inter", Inter, sans-serif;
   font-weight: 500;
 }
 
@@ -416,7 +416,7 @@ h2 {
   list-style: none;
   align-items: center;
   gap: 16px;
-  font-family: "Inter:Bold", Inter, sans-serif;
+  font-family: "Inter", Inter, sans-serif;
   font-size: 27px;
   font-weight: 700;
 }
@@ -490,7 +490,7 @@ h2 {
   justify-content: center;
   color: #fff;
   background: var(--deep-red);
-  font-family: "Inter:Bold", Inter, sans-serif;
+  font-family: "Inter", Inter, sans-serif;
   font-size: 37px;
   font-weight: 700;
   line-height: 49px;
