@@ -1016,3 +1016,54 @@ h2 {
     max-width: 200px;
   }
 }
+
+/* ===== ЕДИНАЯ СЕТКА СТРАНИЦЫ ===== */
+
+:root {
+  --page: min(1200px, 83.3333%);
+}
+
+/* Основные текстовые блоки */
+
+.content {
+  width: min(792px, calc(var(--page) * 0.66));
+  margin-left: calc((100% - var(--page)) / 2);
+  margin-right: auto;
+}
+
+/* Блок вопросов и ответов */
+
+.faq {
+  width: var(--page);
+  margin-inline: auto;
+}
+
+.faq summary {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.faq details p {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Финальный блок */
+
+.signup {
+  width: var(--page);
+  margin-inline: auto;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 480px) {
+  :root {
+    --page: calc(100% - 32px);
+  }
+
+  .content {
+    width: var(--page);
+    margin-inline: auto;
+  }
+}
