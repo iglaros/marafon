@@ -211,7 +211,6 @@ h2 {
 .conversation,
 .meeting,
 .sympathy,
-.stories,
 .faq {
   margin-top: var(--section-gap);
 }
@@ -221,6 +220,10 @@ h2 {
 .sympathy h2,
 .stories h2 {
   margin-bottom: var(--paragraph-gap);
+}
+
+.stories {
+  margin-top: clamp(40px, 6vw, 85px);
 }
 
 .conversation p,
