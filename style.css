@@ -887,9 +887,8 @@ margin: clamp(40px, 5vw, 72px) 0 0;
 } 
 
 .gallery .caption-top-right {
-  order: -1;
+  align-self: start;
   text-align: right;
-  margin-top: 0;
-  margin-bottom: 12px;
-  margin-left: auto;
+  margin: 0;
+  padding-right: 14px;
 }
