@@ -62,7 +62,7 @@ h2 {
   color: #fff;
   background-image:
     linear-gradient(90deg, rgba(56, 5, 14, 0.4), rgba(56, 5, 14, 0.0)), /* Чуть затемнили левый край для читаемости */
-    url("https://i.ibb.co/pv8CX0rJ/hero-image.jpg");
+    url("assets/hero-image.jpg");
 
   /* Картинка заполняет блок, но не искажается */
   background-position: center;
@@ -775,7 +775,7 @@ h2 {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("https://i.ibb.co/pv8CX0rJ/hero-image.jpg");
+  background-image: url("assets/hero-image.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: 61% center;
@@ -915,7 +915,7 @@ h2 {
 /* Новый фон первого экрана */
 
 .hero {
-  background: url("https://i.ibb.co/Yn2729r/hero-image.jpg") 
+  background: url("assets/hero-image.jpg") 
     center center / cover no-repeat;
   aspect-ratio: 1440 / 800;
   padding: 0;
