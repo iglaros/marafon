@@ -948,3 +948,14 @@ margin: clamp(40px, 5vw, 72px) 0 0;
     line-height: 1.3;
   }
 } 
+
+@media (max-width: 700px) {
+  .intro__aside .desktop-break {
+    display: none;
+  }
+
+  .intro__aside {
+    font-size: clamp(15px, 4vw, 18px);
+    line-height: 1.3;
+  }
+} 
